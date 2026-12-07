@@ -193,7 +193,7 @@ deployment. Consent wording did not change, so the consent version stays `2026-1
 
 A second copy pass on 7 December 2026 added site copy on assurance (section 11, pp. 28 and 29)
 and portfolio economics (section 14, pp. 36 to 39): three evidence cards in section 05 (the
-value ledger, assurance by profile, three blocking conditions), a cost question in the FAQ and
+value ledger, assurance by profile, three blocking conditions), a cost question and an audit question in the FAQ and
 a reading route in the request section. The cost answer names no scenario figures beyond the
 six-team setup and its timing. Older sentences follow the v1.2 wording: the steps of the wave
 are called phases instead of blocks (the six foundation blocks keep their name) and M3 is
