@@ -1,6 +1,6 @@
 # Adoption Tree Model website
 
-A landing page based on Willem Knaap's whitepaper, version 1.1 of October 2026 (build 2026-10-05; first
+A landing page based on Willem Knaap's whitepaper, version 1.2 of December 2026 (build 2026-12-06; first
 published September 2026 as version 1.0).
 The original ink, bone and orange design and the animated tree are retained.
 
@@ -17,7 +17,7 @@ The original ink, bone and orange design and the animated tree are retained.
   nothing else in the voice track changed. The pictures were re-rendered from the site's own design system (Archivo,
   IBM Plex Mono, the tree of section 02, the wave ruler of 03, the handover strip of 04), one scene per section, and
   scene 05 ends on the portfolio effect: wave 1, 2 and 3 as shortening bars (faster, more reliable, lower cost per
-  wave, a design expectation per whitepaper p. 11) under the line "Project by project, the organization transforms."
+  wave, an expected result per whitepaper p. 12) under the line "Project by project, the organization transforms."
   Copy rule for the film: every sentence on screen is a sentence the voice says, shown when it is spoken; everything
   else is a label or a figure. It is self-hosted on purpose: no third-party player, so the privacy promise of no
   cookies and no tracking holds. `#explainer` in index.html shows one play target over the poster until first play,
@@ -57,7 +57,7 @@ Open http://127.0.0.1:4173. The form posts to the live Supabase function, which 
    which invalidates every outstanding access link within a minute (the function caches the key for 60
    seconds). Unsubscribe links are signed with `whitepaper_unsub_secret`; do not rotate that one, or the
    unsubscribe links in every delivered email stop working.
-3. Upload the PDF to bucket `whitepaper` as `The_Adoption_Tree_Model_Whitepaper_v1.1_Registered.pdf` (the object name is
+3. Upload the PDF to bucket `whitepaper` as `The_Adoption_Tree_Model_Whitepaper_v1.2.pdf` (the object name is
    the `OBJECT` constant in the function; a new version means a new object, a new constant and a redeploy, and
    the previous object is renamed `ARCHIVED-<build date>-...`). With the CLI:
    `supabase storage cp <file> ss:///whitepaper/<name> --content-type application/pdf --experimental --project-ref <ref>`. The PDF itself is not part of this repository.
@@ -176,3 +176,16 @@ The explainer's closing title card and its poster use the registered mark. Since
 4 November 2026 re-cut, the narration is re-encoded (AAC mono) from the 31 October
 track with the four figure sentences removed; the voice itself is unchanged.
 Changed visual asset URLs carry `?v=20261031` so cached previews refresh.
+
+## Version 1.2 update, 7 December 2026
+
+The private download object is `The_Adoption_Tree_Model_Whitepaper_v1.2.pdf`
+(50 pages, build 2026-12-06; SHA-256 `f6f6baeed955f533e52757d6a50afdc0084ab1e345e9c81120ca363444b79429`).
+Version 1.2 adds section 14, Portfolio economics (pp. 36 to 39), and the assurance
+pages "Assurance: who examines, and who decides" (pp. 28 and 29); the five tools moved
+to pp. 41 to 45. The site copy that names the paper follows: version, date, page count,
+the contents summary in the request section, the page references under each section and
+the request email. The cover is page 1 of the supplied PDF and carries `?v=20261206`.
+The version 1.1 registered object stays in the bucket as a rollback copy, renamed
+`ARCHIVED-2026-10-31-...`. Existing access codes serve the new object after function
+deployment. Consent wording did not change, so the consent version stays `2026-10-31`.
