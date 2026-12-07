@@ -764,4 +764,12 @@
     );
     sections.forEach(function (s) { sio.observe(s); });
   }
+
+  /* ---------- liability notice: open when a link targets it ---------- */
+  var liability = document.getElementById("liability");
+  var openLiability = function () {
+    if (liability && location.hash === "#liability") liability.open = true;
+  };
+  window.addEventListener("hashchange", openLiability);
+  openLiability();
 })();

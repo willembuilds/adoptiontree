@@ -141,7 +141,7 @@ scenes = [
  f"""<div class="dots"></div><p class="kick">An operating model for enterprise AI adoption</p>
 <p class="wm">The Adoption<br>Tree<sup>®</sup></p><p class="wm-label">Model</p>
 <p class="tag">Build AI capability that stays.</p><p class="cta">Get the whitepaper at adoptiontree.ai</p>
-<p class="src">Version 1.1 · adoptiontree.ai</p>{mark}""",
+<p class="src">Version 1.2 · adoptiontree.ai</p>{mark}""",
 ]
 JS = r"""
 const MARK=@@MARK@@; const C=@@C@@; const TOTAL=@@TOTAL@@; const FPS=30; const XF=0.5;

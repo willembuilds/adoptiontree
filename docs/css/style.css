@@ -2046,6 +2046,10 @@ button,a,input,summary{-webkit-tap-highlight-color:transparent}
 .site-footer details{max-width:40rem}
 .site-footer summary{cursor:pointer;color:var(--bone);text-decoration:underline;text-underline-offset:3px}
 .site-footer details p{line-height:1.8}
+.site-footer__notice{grid-column:1/-1;border-top:1px solid var(--line);padding-top:1.2rem}
+.site-footer__notice>p{max-width:40rem;line-height:1.8}
+.site-footer__notice a{color:var(--bone);text-decoration:underline;text-underline-offset:3px}
+#liability{scroll-margin-top:6rem}
 #privacy{scroll-margin-top:6rem}
 @media(min-width:801px) and (max-width:1150px){.nav__cta{display:none}.nav__model{display:none}}
 @media(max-width:800px){

@@ -198,3 +198,19 @@ a reading route in the request section. The cost answer names no scenario figure
 six-team setup and its timing. Older sentences follow the v1.2 wording: the steps of the wave
 are called phases instead of blocks (the six foundation blocks keep their name) and M3 is
 Build + release readiness. The stylesheet link in `docs/index.html` carries `?v=v12`.
+
+A third pass on 7 December 2026 did two things. The explainer film was re-rendered so its end
+card reads Version 1.2 (one line in `tools/explainer/build_film.py`); the narration track is the
+same, sample for sample, and poster and captions did not change. Because the film lifts its
+markup from the site, the wave ruler scene now shows M3 as Build + release readiness, as the
+site does. The mp4 carries `?v=20261207`. And the site now carries a liability notice in the
+footer (`.site-footer__notice`). On the home page and the paper page it is one sentence in
+view and the full text under "Liability and use" (`#liability`; `main.js` opens it when a
+link targets it). The text is the notice on p. 49 of the whitepaper, with "this paper"
+widened to the site and the whitepaper, plus the counsel and trademark sentences of the
+paper's terms of use and one sentence the paper does not need: the notice does not limit
+rights under data-protection law and does not apply to the privacy policy. The privacy and
+unsubscribe pages carry one line about the model and a link to the full notice, so the
+exclusions do not sit under the opt-out and the privacy promises. When the paper's notice
+changes, the footer changes with it. All four pages load `style.css?v=v12b` and the home
+page loads `main.js?v=v12b`.
