@@ -214,3 +214,5 @@ unsubscribe pages carry one line about the model and a link to the full notice, 
 exclusions do not sit under the opt-out and the privacy promises. When the paper's notice
 changes, the footer changes with it. All four pages load `style.css?v=v12b` and the home
 page loads `main.js?v=v12b`.
+
+A second build of v1.2 replaced the first in the bucket on 7 December 2026 under the same object name. It is a US English copyedit with the same pagination and the same cover, so the function, the cover image and every page reference stand. The first build is kept as `ARCHIVED-2026-12-06-The_Adoption_Tree_Model_Whitepaper_v1.2.pdf`. Both builds carry build date 2026-12-06 in the colophon. The site copy follows the new wording: the comma in “as is,” in the liability notice, “a failure can bring it more work”, “priced”, “agreed on”, “scheduled date”, “Agree on what will go live”, “make” a decision instead of “take”, “right away” on the paper page and “check a consent box” on the privacy page.
