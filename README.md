@@ -145,8 +145,9 @@ Not legal advice. The site is live; these items are still open for counsel to co
 
 ## Content decisions
 
-The landing page highlights the premise, six foundation blocks, six gates, transfer test, measurement
-and five working tools, with blurred thumbnails of the five tool sheets that show their shape but not their content. The only survey percentages on the page are in the explainer film, each shown with its source and linked under the frame.
+The landing page highlights the premise, six foundation blocks, six gates, transfer test, measurement,
+the value ledger, assurance and five working tools, and answers the cost question from section 14
+as one synthetic scenario, with blurred thumbnails of the five tool sheets that show their shape but not their content. The only survey percentages on the page are in the explainer film, each shown with its source and linked under the frame.
 The 24-week reference is explicitly working time, with 9 to 12 months elapsed as a planning assumption in
 regulated enterprises. The model is identified as a design proposal awaiting field evaluation.
 
@@ -189,3 +190,11 @@ the request email. The cover is page 1 of the supplied PDF and carries `?v=20261
 The version 1.1 registered object stays in the bucket as a rollback copy, renamed
 `ARCHIVED-2026-10-31-...`. Existing access codes serve the new object after function
 deployment. Consent wording did not change, so the consent version stays `2026-10-31`.
+
+A second copy pass on 7 December 2026 added site copy on assurance (section 11, pp. 28 and 29)
+and portfolio economics (section 14, pp. 36 to 39): three evidence cards in section 05 (the
+value ledger, assurance by profile, three blocking conditions), a cost question in the FAQ and
+a reading route in the request section. The cost answer names no scenario figures beyond the
+six-team setup and its timing. Older sentences follow the v1.2 wording: the steps of the wave
+are called phases instead of blocks (the six foundation blocks keep their name) and M3 is
+Build + release readiness. The stylesheet link in `docs/index.html` carries `?v=v12`.
