@@ -216,3 +216,10 @@ changes, the footer changes with it. All four pages load `style.css?v=v12b` and 
 page loads `main.js?v=v12b`.
 
 A second build of v1.2 replaced the first in the bucket on 7 December 2026 under the same object name. It is a US English copyedit with the same pagination and the same cover, so the function, the cover image and every page reference stand. The first build is kept as `ARCHIVED-2026-12-06-The_Adoption_Tree_Model_Whitepaper_v1.2.pdf`. Both builds carry build date 2026-12-06 in the colophon. The site copy follows the new wording: the comma in “as is,” in the liability notice, “a failure can bring it more work”, “priced”, “agreed on”, “scheduled date”, “Agree on what will go live”, “make” a decision instead of “take”, “right away” on the paper page and “check a consent box” on the privacy page.
+
+## Consent wording, 31 December 2026
+
+The consent text no longer covers "AI adoption services" or the application of the model within the
+requester's organization. It covers updates about the whitepaper, the model and related research. The form,
+the function (`CONSENT_TEXT`), the privacy policy and the unsubscribe page say the same. New consent records use
+version `2026-12-31`; historical records keep the text and version they were given under.
